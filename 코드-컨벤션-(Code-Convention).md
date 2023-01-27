@@ -16,7 +16,6 @@ ex) getUserInformation(), handlerCountUp()
 ```
 
 <br>
-
 4. Class, Constructor를 작성할 때는 Camel Case(카멜 케이스)를 사용합니다.
 ```
 ex) class MyTestCase {}
