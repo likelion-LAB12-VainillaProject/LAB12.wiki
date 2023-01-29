@@ -36,6 +36,7 @@
 - 🚑 `:ambulance:`:  Critical hotfix
 - 🔀 `:twisted_rightwards_arrows:` : 브랜치 병합(merge)
 - 📦 `:package:` : 패키지 파일 수정
+- ✅ `:white_check_mark:` : 테스트코드 추가 및 수정
 - 🥚 `:egg:` : 이스터에그 추가
 - ⬇️ `:arrow_down:` : 의존성 낮춤
 - ⬆️ `:arrow_up:` : 의존성 높힘
