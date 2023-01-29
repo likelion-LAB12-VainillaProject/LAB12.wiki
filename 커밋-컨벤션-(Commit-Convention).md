@@ -21,6 +21,7 @@
 - 🚧 `:construction:` : 진행중인 일(충돌방지)
 - 🔧 `:wrench:` : 구성 파일 수정
 - 🔥 `:fire:` : 코드나 파일 삭제
+- 🚨 `:rotating_light:` : light warnings
 - 💄 `:lipstick:` : UI/Style 추가 및 업데이트
 - 💫 `:dizzy:` : 애니매이션/transitions 추가 및 수정
 - 🚚 `:truck:` : 파일 이름 변경/이동
