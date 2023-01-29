@@ -1,5 +1,8 @@
 ## 📌 Naming Convention
 
+BEM 참고
+https://tech.elysia.land/%EB%84%A4%EC%9D%B4%EB%B0%8D-%EC%BB%A8%EB%B2%A4%EC%85%98-bem-b291ba7bff01
+
 1. 변수, 함수, 인스턴스를 작성할 때는 Camel Case(카멜 케이스)를 사용합니다.
 
 ```
