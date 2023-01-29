@@ -21,10 +21,12 @@
 - 🔧 `:wrench:` : 구성 파일 수정
 - 🔥 `:fire:` : 코드나 파일 삭제
 - 💄 `:lipstick:` : UI/Style 추가 및 업데이트
-- 🚚 `:truck:` : 파일 이름 변경 or 이동
+- 💫 `:dizzy:` : 애니매이션/transitions 추가 및 수정
+- 🚚 `:truck:` : 파일 이름 변경/이동
 - ⚡ `:zap:` : 성능 향상
 - ♿ `:wheelchair:` : 접근성 향상
-- :blub:
+- 🦺 `:safety_vest:` : validation 추가 및 수정
+- 🍺 `:beer:` : 술먹고 코딩함
 
 
 ### 자주 안 쓰일 것 같은 것
@@ -34,10 +36,10 @@
 - 🔀 `:twisted_rightwards_arrows:` : 브랜치 병합(merge)
 - 🚧 `:construction:` : 진행중인 일(충돌방지)
 - 📦 `:package:` : 패키지 파일 수정
+- 🥚 `:egg:` : 이스터에그 추가
 - ⬇️ `:arrow_down:` : 의존성 낮춤
 - ⬆️ `:arrow_up:` : 의존성 높힘
 - 🚀 `:rocket:` : 배포
-
 
 ## 📌 Description
 
