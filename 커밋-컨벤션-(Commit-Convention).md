@@ -9,6 +9,36 @@
 - `setting` : Eslint, dependency, config 파일 등의 수정 사항
 - `docs` : README 파일 수정
 
+## 📌 이모지
+한눈에 알아보기 쉽도록 하는 것입니다! 커밋 말고도, 이슈, 코멘트에서도 많이 쓰입니다.
+
+### 자주 쓰일 것 같은 것
+
+- 📝 `:memo:`: 문서 생성/업데이트
+- 🐛 `:bug:` : 버그 수정
+- ❇️ `:sparkles:` : 새로운 '기능' 추가
+- 💩 `:poop:` : 개똥같은 코드로서, 개선이 필요함
+- 🔧 `:wrench:` : 구성 파일 수정
+- 🔥 `:fire:` : 코드나 파일 삭제
+- 💄 `:lipstick:` : UI/Style 추가 및 업데이트
+- 🚚 `:truck:` : 파일 이름 변경 or 이동
+- ⚡ `:zap:` : 성능 향상
+- ♿ `:wheelchair:` : 접근성 향상
+- :blub:
+
+
+### 자주 안 쓰일 것 같은 것
+
+- 🎉 `:tada:`: 프로젝트 생성
+- 🚑 `:ambulance:`:  Critical hotfix
+- 🔀 `:twisted_rightwards_arrows:` : 브랜치 병합(merge)
+- 🚧 `:construction:` : 진행중인 일(충돌방지)
+- 📦 `:package:` : 패키지 파일 수정
+- ⬇️ `:arrow_down:` : 의존성 낮춤
+- ⬆️ `:arrow_up:` : 의존성 높힘
+- 🚀 `:rocket:` : 배포
+
+
 ## 📌 Description
 
 - 커밋 메시지가 너무 길지 않아야합니다.
