@@ -36,6 +36,7 @@
 - 🎉 `:tada:`: 프로젝트 생성
 - 🚑 `:ambulance:`:  Critical hotfix
 - 🔀 `:twisted_rightwards_arrows:` : 브랜치 병합(merge)
+- ⏪ `:rewind:` : 되돌아감
 - 📦 `:package:` : 패키지 파일 수정
 - ✅ `:white_check_mark:` : 테스트코드 추가 및 수정
 - 🥚 `:egg:` : 이스터에그 추가
