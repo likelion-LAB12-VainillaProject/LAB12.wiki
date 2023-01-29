@@ -18,6 +18,7 @@
 - 🐛 `:bug:` : 버그 수정
 - ❇️ `:sparkles:` : 새로운 '기능' 추가
 - 💩 `:poop:` : 개똥같은 코드로서, 개선이 필요함
+- 🚧 `:construction:` : 진행중인 일(충돌방지)
 - 🔧 `:wrench:` : 구성 파일 수정
 - 🔥 `:fire:` : 코드나 파일 삭제
 - 💄 `:lipstick:` : UI/Style 추가 및 업데이트
@@ -34,7 +35,6 @@
 - 🎉 `:tada:`: 프로젝트 생성
 - 🚑 `:ambulance:`:  Critical hotfix
 - 🔀 `:twisted_rightwards_arrows:` : 브랜치 병합(merge)
-- 🚧 `:construction:` : 진행중인 일(충돌방지)
 - 📦 `:package:` : 패키지 파일 수정
 - 🥚 `:egg:` : 이스터에그 추가
 - ⬇️ `:arrow_down:` : 의존성 낮춤
