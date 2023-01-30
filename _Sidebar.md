@@ -4,7 +4,7 @@
 
 <details> 
 <summary>
-Daily Scrum</summary>
+Daily Scrum 🌱</summary>
 <ul>
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/2023.01.29-%EB%8D%B0%EC%9D%BC%EB%A6%AC-%ED%9A%8C%EA%B3%A0">2023.01.29.일</a></li>
 
@@ -15,8 +15,8 @@ Daily Scrum</summary>
 
 <h1> 🗂️ Convention </h1>
 <ul>
-<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)">커밋 컨벤션</a></li>
-<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention)">코드 컨벤션</a></li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)">✅ 커밋 컨벤션</a></li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention)">✅ 코드 컨벤션</a></li>
 </ul>
 
 
