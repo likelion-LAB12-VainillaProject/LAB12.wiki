@@ -16,7 +16,7 @@ Daily Scrum 🌱</summary>
 <h1> 💡 Ground Rule </h1>
 <ul>
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BB%A4%EB%B0%8B-%EC%BB%A8%EB%B2%A4%EC%85%98-(Commit-Convention)">✅ 커밋 컨벤션</a></li>
-<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention)">✅ 코드 컨벤션</a></li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EC%BD%94%EB%93%9C-%EC%BB%A8%EB%B2%A4%EC%85%98-(Code-Convention)">✅ 코딩 컨벤션</a></li>
 <li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/%EB%B8%8C%EB%9E%9C%EC%B9%98-%EC%A0%84%EB%9E%B5-(Git-Flow)">✅ 브랜치 전략</a></li>
 </ul>
 
