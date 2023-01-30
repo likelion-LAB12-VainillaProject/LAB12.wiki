@@ -6,6 +6,6 @@
 <summary>
 Daily Scrum</summary>
 <ul>
-<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/Dailly-Review"/>2023.01.29</li>
+<li><a href="https://github.com/likelion-LAB12-VainillaProject/LAB12/wiki/Dailly-Review"/>2023.01.29</a></li>
 </ul>
 </details>
